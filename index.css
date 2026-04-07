@@ -1,0 +1,107 @@
+/* Main Container */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 80px 50px;
+    min-height: 50vh;
+}
+
+.container-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 50px 80px 50px;
+}
+
+/* Left Side - Text */
+.content-left {
+    flex: 1;
+}
+
+.title {
+    font-family: 'RigidDisplay';
+    font-size: clamp(40px, 8vw, 80px);
+    font-weight: 300;
+    letter-spacing: 2px;
+    line-height: 1.0;
+    max-width: 1011px;
+}
+
+.title-physio {
+    color: #4CB3B7;
+}
+
+.title-move {
+    color: #676161;
+}
+
+/* Right Side - Illustration */
+.content-right {
+    text-align: right;
+}
+
+.content-right img {
+    width: 100%;
+    max-width: 592px;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 40px 20px;
+    }
+
+    .container-bottom {
+        padding: 0 0px 0px 0px;
+    }
+
+    .title {
+        font-size: clamp(30px, 6vw, 60px);
+    }
+}
+
+/* Right Side - Illustration */
+.content-right {
+    text-align: right;
+}
+
+.illustration {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    background: linear-gradient(135deg, #FDD8C8 0%, #F5E6D3 100%);
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    font-size: 14px;
+    margin: 0 auto;
+}
+
+/* Buttons Section */
+.buttons-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 80px 50px;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .title {
+        font-size: 40px;
+    }
+
+    .buttons-section {
+        padding: 40px 20px;
+    }
+}
